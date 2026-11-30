@@ -1,2 +1,2 @@
 // Updated by start-pages-tunnel.sh.
-window.CURRENT_URL = 'https://rights-meal-useful-collectors.trycloudflare.com';
+window.CURRENT_URL = 'https://anyway-rear-taste-mirror.trycloudflare.com';
