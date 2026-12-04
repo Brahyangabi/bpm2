@@ -1,2 +1,2 @@
 // Updated by start-pages-tunnel.sh.
-window.CURRENT_URL = 'https://mic-student-grown-annex.trycloudflare.com';
+window.CURRENT_URL = 'https://felt-alpha-driving-stainless.trycloudflare.com';
